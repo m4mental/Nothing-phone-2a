@@ -11,10 +11,10 @@ Learn how to root your device via fastboot and how to safely install official sy
 ---
 
 ## 🟢 Stable Channel (Nothing OS Stable)
-*Current Tracked Version:* `Pacman_C5.0-261112-1938`
+*Current Tracked Version:* `Pacman_C5.0-261203-1127`
 
 ### 📱 Stock Update (No Root)
-*   👉 **[Go to Latest Stock Stable Release](https://github.com/m4mental/Nothing-phone-2a/releases/tag/Pacman_C5.0-261112-1938)**
+*   👉 **[Go to Latest Stock Stable Release](https://github.com/m4mental/Nothing-phone-2a/releases/tag/Pacman_C5.0-261203-1127)**
 
 ### 🧬 Patched Init_Boot Images (Stable)
 *   👉 **[KernelSU (v3.3.1) APK](https://github.com/m4mental/Nothing-phone-2a/releases/tag/KernelSU-v3.3.1)**
@@ -37,4 +37,4 @@ Learn how to root your device via fastboot and how to safely install official sy
 *   👉 **[SukiSU-Ultra Beta (null) APK](https://github.com/m4mental/Nothing-phone-2a/releases/tag/SukiSU-Ultra-Beta-null)**
 
 ---
-*Auto-updated by GitHub Actions. Last check: 20 Nov 2026, 01:15 AM IST*
+*Auto-updated by GitHub Actions. Last check: 09 Dec 2026, 04:15 AM IST*
